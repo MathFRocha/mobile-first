@@ -1,0 +1,55 @@
+@import url("./styles/header.css");
+@import url("./styles/banner.css");
+@import url("./styles/carrosel.css");
+@import url("./styles/topicos.css");
+@import url("./styles/contato.css");
+@import url("./styles/footer.css");
+
+:root{
+    --cor-de-fundo: #ebecee;
+    --branco: #ffffff;
+    --laranja:#eb9800;
+    --azul-degrade: linear-gradient(97.54deg, #002F52 35.49%, #326589 165.37%);
+    --font-principal:'Poppins', 'Sans-serif';
+    --preto:#000000;
+    --azul: #002f52;
+    
+}
+body{
+    background-color: var(--cor-de-fundo);
+    font-family: var(--font-principal);
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.swiper-button-prev, .swiper-button-next{
+    display: none;
+}
+
+.swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--azul);
+  opacity: 0.5;
+  transition: width 0.2s ease, opacity 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  width: 24px;     /* efeito alongado */
+  border-radius: 10px;
+  opacity: 2;
+}
+
+.swiper{
+    overflow: hidden;
+}
+
+.swiper-slide{
+    width: 180px;
+}
+.container__principal{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
